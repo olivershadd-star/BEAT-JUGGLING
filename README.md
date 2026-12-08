@@ -40,3 +40,9 @@ Un VST3 (instrument) pour Ableton qui joue du **passe-passe séquencé** : on po
 
 ## Compilation
 Chaque envoi sur `main` lance la compilation Windows dans GitHub Actions. Quand le numéro de version change dans `CMakeLists.txt` (`project(BEAT_JUGGLING VERSION …)`), le ZIP numéroté est publié tout seul dans **Releases** (voir « Télécharger » plus haut).
+
+## Attribution / Paternité
+
+**Aniki Shad / ANKS Labs — BEAT-JUGGLING.** Si vous réutilisez les contributions originales d'ANKS Labs lorsque la licence le permet, merci de citer leur auteur et [le projet source](https://github.com/olivershadd-star/BEAT-JUGGLING). Respectez les licences et crédits des tiers. Cette mention ne change pas la licence du dépôt.
+
+If you reuse original ANKS Labs contributions where permitted, please credit **Aniki Shad / ANKS Labs** and link to the original project. Preserve third-party notices and applicable licences. This notice does not grant additional rights or change the project's licence.
